@@ -1,0 +1,912 @@
+{
+  "date": "2026-12-23",
+  "edition": "evening",
+  "displayDate": "Wednesday, December 23, 2026",
+  "generationProvider": "source-based fallback",
+  "fragment": "<p class=\"article-lead\">The day's crypto news is a mixture of market positioning, fund flows, policy updates, and company decisions. The headlines below are worth reading for the detail behind them, not just the reaction on a price chart.</p>\n    <section><h2>What is moving the conversation</h2><p><strong>Inside Claude&#39;s review of bitcoin&#39;s quantum defenses and the gaps it found.</strong> The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check. Readers should check the original report before treating the headline as a confirmed change in the market.</p>\n<p><strong>Ethereum&#39;s plan to survive quantum computers favors its biggest ETH stakers.</strong> Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography. Readers should check the original report before treating the headline as a confirmed change in the market.</p>\n<p><strong>Zcash outperformed bitcoin in crypto&#39;s latest bounce. That&#39;s only half the story..</strong> Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher. Readers should check the original report before treating the headline as a confirmed change in the market.</p>\n<p><strong>Bitcoin jumps to $48,000 as Anthropic&#39;s Claude has good things to say on cryptography upgrades.</strong> The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet. Readers should check the original report before treating the headline as a confirmed change in the market.</p>\n<p><strong>CFTC sues California over Kalshi legal action, adding to slate of states it&#39;s fighting.</strong> The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets. Readers should check the original report before treating the headline as a confirmed change in the market.</p>\n<p><strong>Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal.</strong> The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC. Readers should check the original report before treating the headline as a confirmed change in the market.</p></section>\n    <section><h2>Market context</h2><p>Bitcoin is around $47,218 with a +3.42% 24-hour move, while Ether is around $1,516.95 with a +2.55% move. Those figures are a snapshot, not a forecast. The useful question is whether the move is supported by spot demand, volume, and a clear change in the news.</p><p>When the market is quiet, leverage and liquidity can matter as much as direction. A small headline can move price quickly when traders are positioned too closely on one side.</p></section>\n    <section><h2>What to watch next</h2><ul class=\"article-watchlist\"><li>New ETF creations and redemptions.</li><li>Futures open interest and funding rates.</li><li>Fresh regulatory text or official statements.</li><li>Security warnings, outages, or custody changes.</li><li>Whether the reported developments become live products rather than announcements.</li></ul></section>\n    <p class=\"article-closing\">The fairest reading today is cautious attention. There are real developments in the industry, but none should be stretched into a guaranteed market direction.</p>",
+  "items": [
+    {
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "description": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check.",
+      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "pubDate": "Wed, 23 Dec 2026 06:43:02 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "description": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography.",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "pubDate": "Wed, 23 Dec 2026 06:02:31 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "description": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher.",
+      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "pubDate": "Wed, 23 Dec 2026 05:21:39 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "description": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet.",
+      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+      "pubDate": "Tue, 22 Dec 2026 22:04:29 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "description": "The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets.",
+      "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+      "pubDate": "Tue, 22 Dec 2026 16:39:20 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "description": "The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC.",
+      "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+      "pubDate": "Tue, 22 Dec 2026 16:28:39 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "description": "Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January.",
+      "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+      "pubDate": "Tue, 22 Dec 2026 13:42:49 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
+      "description": "After a dramatic four-day run higher, the Nasdaq is down nearly 2%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.",
+      "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+      "pubDate": "Tue, 22 Dec 2026 12:58:36 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "description": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars.",
+      "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "pubDate": "Tue, 22 Dec 2026 12:23:21 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "description": "The payout follows Galaxy's decision to pull out of a $1.2 billion acquisition in 2022 as crypto markets crumbled.",
+      "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+      "pubDate": "Tue, 22 Dec 2026 11:55:12 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+      "description": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins.",
+      "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+      "pubDate": "Tue, 22 Dec 2026 09:32:09 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "description": "The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak.",
+      "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+      "pubDate": "Tue, 22 Dec 2026 08:10:47 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+      "description": "Bitmax, whose shares surged 420% in the first half of 2025, plans to convert its entire bitcoin holding into USDT to limit further losses alongside a deal that would change control of the company.",
+      "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+      "pubDate": "Tue, 22 Dec 2026 07:55:26 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
+      "description": "Industry leaders argue speculation is a market fixture simply moving into more mature and sophisticated corners of the crypto market.",
+      "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+      "pubDate": "Tue, 22 Dec 2026 06:27:57 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "description": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet.",
+      "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+      "pubDate": "Tue, 22 Dec 2026 05:28:05 +0000",
+      "source": "www.coindesk.com"
+    },
+    {
+      "title": "XRP ETF Down 82% From Its Peak, Plans 1-for-10 Reverse Split",
+      "description": "Volatility Shares will run a 1-for-10 reverse split of its XRP ETF on Dec. 29 after an 82% slide. Here is what it means for XRPI shareholders.",
+      "link": "https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29/",
+      "pubDate": "Wed, 23 Dec 2026 10:30:00 +0000",
+      "source": "news.bitcoin.com"
+    },
+    {
+      "title": "Mystery Whale Amasses $150M in Zcash as ZEC Price Skyrockets Over 40%",
+      "description": "A mystery Zcash whale has gathered 184,617 ZEC since Nov. 11. The stack topped $150 million as Claude's praise sent the ZEC price up 40%.",
+      "link": "https://news.bitcoin.com/crypto-news/zcash-whale-150-million-zec-price-surge/",
+      "pubDate": "Wed, 23 Dec 2026 09:30:00 +0000",
+      "source": "news.bitcoin.com"
+    },
+    {
+      "title": "Bitcoin Price Hits $49.6K, Then Fades as $50K Odds Slip Below 50%",
+      "description": "Bitcoin price came within $412 of $50,000 before sliding to $47,000. Polymarket odds of a December breakout fell from 74% to 49.5%.",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-hits-49-6k-then-fades-as-50k-odds-slip-below-50/",
+      "pubDate": "Wed, 23 Dec 2026 08:30:00 +0000",
+      "source": "news.bitcoin.com"
+    },
+    {
+      "title": "DOJ Cracks Down on Global Crypto Ponzi Scheme, Seizing 48 Domains",
+      "description": "The DOJ seizes 48 domains tied to an alleged international crypto Ponzi scheme as reported cryptocurrency investment fraud losses reach $8.65 billion.",
+      "link": "https://news.bitcoin.com/crypto-news/doj-cracks-down-on-global-crypto-ponzi-scheme-seizing-48-domains/",
+      "pubDate": "Wed, 23 Dec 2026 07:30:00 +0000",
+      "source": "news.bitcoin.com"
+    },
+    {
+      "title": "VanEck Debuts Onchain Money Market Fund for Stablecoin Reserves",
+      "description": "VanEck has opened its first publicly available tokenized fund, giving stablecoin issuers a new option for holding reserves. The government money market fund starts at $1,000 and distributes income daily to shareholders when available. Key TakeawaysIssuers can back stablecoins with VLTXX shares that meet reserve rules.Fund shares recorded on a blockchain are called VAULT tokens.Investors [&#8230;]",
+      "link": "https://news.bitcoin.com/finance/vaneck-debuts-onchain-money-market-fund-for-stablecoin-reserves/",
+      "pubDate": "Wed, 23 Dec 2026 05:30:00 +0000",
+      "source": "news.bitcoin.com"
+    },
+    {
+      "title": "North Korea Tied to Nearly 9 in 10 Dollars Lost in Crypto Hacks",
+      "description": "Hackers with suspected links to North Korea accounted for nearly nine in 10 dollars stolen in crypto service hacks through early December, Chainalysis estimated.",
+      "link": "https://news.bitcoin.com/featured/north-korea-tied-to-nearly-9-in-10-dollars-lost-in-crypto-hacks/",
+      "pubDate": "Wed, 23 Dec 2026 04:05:00 +0000",
+      "source": "news.bitcoin.com"
+    },
+    {
+      "title": "BlockDown Festival Dubai Partners With The Best Event for AfterDark Music Festival Experience",
+      "description": "TBE AfterDark will close the two-day Web3, AI and robotics festival on January 27, 2027, at The Plaza in Uptown Dubai.",
+      "link": "https://news.bitcoin.com/press-releases/blockdown-festival-dubai-partners-with-the-best-event-for-afterdark-music-festival-experience/",
+      "pubDate": "Wed, 23 Dec 2026 02:45:00 +0000",
+      "source": "news.bitcoin.com"
+    },
+    {
+      "title": "US Lawmakers Urge Banks to Switch to Quantum-Safe Security Immediately",
+      "description": "Four U.S. House lawmakers want financial institutions to begin adopting quantum-resistant security immediately. Their bipartisan letter calls for firms of all sizes to work together to protect customers' account access, sensitive data, and assets. Key TakeawaysHouse leaders consider quantum-safe upgrades vital to national security.Lawmakers named no deadline but pledged appropriate government support.The House letter also [&#8230;]",
+      "link": "https://news.bitcoin.com/regulation-and-legal/us-lawmakers-urge-banks-to-switch-to-quantum-safe-security-immediately/",
+      "pubDate": "Wed, 23 Dec 2026 02:30:00 +0000",
+      "source": "news.bitcoin.com"
+    },
+    {
+      "title": "Blackrock, Vaneck and Wellington Earn AAA Ratings for Solana Funds",
+      "description": "Eleven tokenized investment funds on Solana have received independent risk assessments, with products from Blackrock, Vaneck, and Wellington Management securing the highest ratings.",
+      "link": "https://news.bitcoin.com/security/blackrock-vaneck-wellington-earn-aaa-ratings-solana-funds/",
+      "pubDate": "Wed, 23 Dec 2026 01:30:00 +0000",
+      "source": "news.bitcoin.com"
+    },
+    {
+      "title": "Eclipse Mainnet to Shut Down as Ethereum L2 Closures Mount in 2026",
+      "description": "Eclipse Mainnet will shut down on March 31, 2027, after raising $65 million, joining a growing wave of Ethereum L2 network closures.",
+      "link": "https://news.bitcoin.com/crypto-news/eclipse-mainnet-to-shut-down-as-ethereum-l2-closures-mount-in-2026/",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+      "source": "news.bitcoin.com"
+    },
+    {
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "description": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
+      "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 09:38:14 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "description": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
+      "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 09:00:17 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 05:57:22 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "description": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 04:07:23 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "description": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+      "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 00:55:18 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
+      "description": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
+      "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 23:02:28 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Gemini expands prediction market business as crypto trading slows",
+      "description": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+      "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 20:29:20 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+      "description": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+      "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 19:45:13 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "description": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
+      "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 19:22:24 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "description": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
+      "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 19:09:44 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "description": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 17:15:35 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "description": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
+      "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 14:04:58 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+      "description": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
+      "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 13:32:19 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+      "description": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
+      "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "description": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
+      "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 12:21:50 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+      "description": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
+      "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 12:01:57 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "description": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
+      "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 11:40:44 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Eclipse announces wind-down 2 years after mainnet launch",
+      "description": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.",
+      "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 10:53:12 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "description": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 10:14:15 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "description": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+      "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 09:27:56 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+      "description": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
+      "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 07:55:40 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "description": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 03:36:21 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "description": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 00:25:54 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "description": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+      "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 23:56:36 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "description": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 23:08:15 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "description": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
+      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 21:40:33 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+      "description": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
+      "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 21:00:29 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+      "description": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
+      "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 20:38:35 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "description": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
+      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 19:25:26 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "description": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
+      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 18:26:41 +0000",
+      "source": "cointelegraph.com"
+    },
+    {
+      "title": "Five of the Best-Performing Crypto Stocks of 2026",
+      "description": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
+      "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+      "pubDate": "Tue, 22 Dec 2026 19:01:02 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
+      "description": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
+      "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+      "pubDate": "Tue, 22 Dec 2026 17:01:03 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+      "description": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
+      "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+      "pubDate": "Tue, 22 Dec 2026 16:01:02 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "description": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+      "pubDate": "Tue, 22 Dec 2026 15:18:13 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+      "description": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
+      "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+      "pubDate": "Tue, 22 Dec 2026 13:06:49 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "description": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
+      "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+      "pubDate": "Tue, 22 Dec 2026 12:56:57 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "description": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
+      "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+      "pubDate": "Tue, 22 Dec 2026 10:05:07 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "description": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
+      "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "pubDate": "Mon, 21 Dec 2026 19:01:03 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+      "description": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
+      "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+      "pubDate": "Mon, 21 Dec 2026 17:01:03 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+      "description": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
+      "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+      "pubDate": "Mon, 21 Dec 2026 14:28:41 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "description": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+      "pubDate": "Mon, 21 Dec 2026 13:35:36 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+      "description": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
+      "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+      "pubDate": "Mon, 21 Dec 2026 13:27:48 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "description": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
+      "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+      "pubDate": "Mon, 21 Dec 2026 12:48:18 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "description": "&#34;That phase is over,&#34; Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what &#34;actually works.&#34;",
+      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "pubDate": "Mon, 21 Dec 2026 10:37:09 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+      "description": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
+      "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+      "pubDate": "Mon, 21 Dec 2026 09:50:01 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "description": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "pubDate": "Sun, 20 Dec 2026 15:01:04 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "description": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "pubDate": "Sat, 19 Dec 2026 15:01:03 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "description": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
+      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "pubDate": "Fri, 18 Dec 2026 21:36:02 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+      "description": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+      "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+      "pubDate": "Fri, 18 Dec 2026 19:36:02 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+      "description": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "pubDate": "Fri, 18 Dec 2026 17:52:03 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+      "description": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
+      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+      "pubDate": "Fri, 18 Dec 2026 17:08:44 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+      "description": "The FBI said North Korea's TraderTraitor used fake job listings and &#34;code review tests&#34; to plant malware and steal crypto from companies.",
+      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+      "pubDate": "Fri, 18 Dec 2026 13:18:36 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+      "description": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
+      "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+      "pubDate": "Fri, 18 Dec 2026 13:07:43 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+      "description": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
+      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+      "pubDate": "Fri, 18 Dec 2026 12:55:58 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "description": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
+      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "pubDate": "Fri, 18 Dec 2026 11:40:30 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+      "description": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it.",
+      "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+      "pubDate": "Fri, 18 Dec 2026 10:31:02 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "description": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "pubDate": "Thu, 17 Dec 2026 22:59:41 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "description": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "pubDate": "Thu, 17 Dec 2026 22:41:13 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+      "description": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
+      "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+      "pubDate": "Thu, 17 Dec 2026 21:35:52 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "description": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "pubDate": "Thu, 17 Dec 2026 20:05:41 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "description": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
+      "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "pubDate": "Thu, 17 Dec 2026 18:46:03 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "description": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "pubDate": "Thu, 17 Dec 2026 18:01:58 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "description": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January.",
+      "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+      "pubDate": "Thu, 17 Dec 2026 17:06:05 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "description": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
+      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "pubDate": "Thu, 17 Dec 2026 16:26:58 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+      "description": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "pubDate": "Thu, 17 Dec 2026 15:27:34 +0000",
+      "source": "decrypt.co"
+    },
+    {
+      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+      "description": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
+      "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+      "pubDate": "Wed, 23 Dec 2026 07:31:47 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+      "description": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+      "pubDate": "Wed, 23 Dec 2026 06:00:00 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+      "description": "Zcash rallied",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+      "pubDate": "Tue, 22 Dec 2026 21:25:07 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+      "description": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
+      "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+      "pubDate": "Tue, 22 Dec 2026 16:23:32 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+      "description": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
+      "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+      "pubDate": "Tue, 22 Dec 2026 15:07:29 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+      "description": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
+      "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+      "pubDate": "Tue, 22 Dec 2026 07:43:19 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+      "description": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+      "pubDate": "Tue, 22 Dec 2026 04:45:00 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+      "description": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
+      "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+      "pubDate": "Mon, 21 Dec 2026 21:46:39 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
+      "description": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
+      "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+      "pubDate": "Mon, 21 Dec 2026 20:33:31 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
+      "description": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.",
+      "link": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
+      "pubDate": "Mon, 21 Dec 2026 17:05:02 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+      "description": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.",
+      "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+      "pubDate": "Mon, 21 Dec 2026 16:30:54 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+      "description": "The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total holdings to 855,000 BTC acquired for approximately $64.42 billion at an average price of $75,340. The company also sold […]",
+      "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+      "pubDate": "Mon, 21 Dec 2026 15:57:35 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+      "description": "Bitmine's Ethereum buying campaign reaches its stated limit as its staking operations account for most of its ether holdings.",
+      "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+      "pubDate": "Mon, 21 Dec 2026 14:40:32 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+      "description": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
+      "link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+      "pubDate": "Mon, 21 Dec 2026 14:00:00 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+      "description": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+      "pubDate": "Mon, 21 Dec 2026 13:01:10 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+      "description": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
+      "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+      "pubDate": "Mon, 21 Dec 2026 08:26:17 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
+      "description": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access.",
+      "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+      "pubDate": "Mon, 21 Dec 2026 06:59:40 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+      "description": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+      "pubDate": "Sun, 20 Dec 2026 21:48:21 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+      "description": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
+      "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+      "pubDate": "Sun, 20 Dec 2026 21:13:10 +0000",
+      "source": "www.theblock.co"
+    },
+    {
+      "title": "Crypto ETF News Today: BTC Inflows, ETH SOL Hit Outflow",
+      "link": "https://www.coingabbar.com/en/crypto-etf-news-today-btc-inflows-eth-sol-outflows-update",
+      "description": "# Crypto ETF News Today: BTC See Inflows, ETH SOL Hit Outflow\n- Bitcoin ETFs logged a second straight day of inflows, pulling in $175.99M on Oct 27, led by BlackRock.\n- Ethereum ETFs continue the outflow trend with $60.22M in fresh outflows, while Solana ETFs posted their biggest October outflow at -$19.16M.\n- The Fed meeting today carries a 90.6% chance of no rate hike, a big reason the whole crypto market is trading green. [...] \n## Crypto ETF News Today: Bitcoin, Ethereum, XRP and Solana Update\n### Ethereum ETF Inflow News: The Outflow Streak Continues\nEthereum ETFs couldn’t shake off the outflow trend. The fund saw a daily net outflow of -$60.22M today. Fidelity and Grayscale still pulled in money, adding $28.58M and $4.48M respectively, but BlackRock offset both with a $93.28M outflow of its own.\n\nEthereum ETF Outflow today\n\nSource: SoSoValue Chart [...] Cumulative net inflow for Ethereum ETFs now stands at $12.57 billion, on $392.33M of value traded in a day. Total net assets touch $14.18 billion, or 4.95% of Ethereum’s market cap, also a sharp rise from the day before.\n\n$1 today sits at $2,349.24, up 2.1%. Market cap is $287.008 billion, and 24-hour trading volume came in at $9.573 billion.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Crypto News Today: Bitcoin Slips, ETF Inflows Return",
+      "link": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-big-money-market-update",
+      "description": "# Crypto News Today: Why Big Money Is Split on Bitcoin and Ethereum?\nCrypto News Today Banner\n\n## Crypto News Today: Is ETF Money Quietly Backing Bitcoin Over Ethereum?\n\nIn Crypto news today, Bitcoin ETF inflows returned for a third straight session on December 9, 2026, with US spot BTC ETFs adding $177.11M, while Ethereum funds logged their first inflow after six sessions of selling.\n\nThe split arrived as BTC slid toward $47K. This crypto market update is current as of December 11, 2026. [...] \n\n### Key Takeaways\n- Spot BTC ETFs gained $809.12M from December 7 to 9, after about $1.375B left the funds from December 1 to 4.\n- Ethereum ETFs recorded a net outflow of $277.81M from December 1 to 8, then a $6.14M inflow on December 9.\n- CoinGecko lists BTC at $47,062.75 and ETH at $1,455.54, both lower over 24 hours.\n- Volatility Shares launched its 3x BTC, BITH, on December 10. The latest developments also include Coinbase's quantum-readiness roadmap. [...] \n## Ethereum ETF First Inflow After Outflow Streak: Is Selling Over?\nEthereum ETFs recorded a modest $6.14M net inflow on December 9, ending their six-session outflow streak. Cumulative net inflows reached $10.52B.\n\nEthereum ETF outflows today, meaning the latest posted session, have therefore eased rather than reversed.\n\nTotal net assets stood at $7.42B, down from $8.67B on December 1. Withdrawals explain only about $278M of that gap, so lower prices likely account for the rest.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Crypto News Today: Wallet Alert, ETF Flows and a BTC Price Swing | CoinStats",
+      "link": "https://coinstats.app/news/822b0a76d0a4c2db23120535b9586a88a4efdf6a67ecb4c10199e504ab9e7510_Crypto-News-Today-Wallet-Alert-ETF-Flows-and-a-BTC-Price-Swing",
+      "description": "# Crypto News Today: Wallet Alert, ETF Flows and a BTC Price Swing\n## BTC and ETH Prices Recover From December 11 Lows\nEthereum Price today\n\n## Crypto News Today: Bitcoin Ethereum ETF Flows Moved Apart\n\nSoSoValue spot ETF data records a Bitcoin ETF outflow December 10 2026 of $41.05M, while spot Ethereum ETFs added $19.04M. \n\nBitcoin ETF flows had been positive for three sessions, while crypto news today Bitcoin Ethereum ETF flows now diverge. On Ethereum ETF inflow today, $19.04M is the latest published session. [...] \n|  |  |  |\n|---|---|---|\n| Date | Spot Bitcoin ETF | Spot Ethereum ETF |\n| Dec 7 | +$213.88M | -$33.56M |\n| Dec 8 | +$418.13M | -$10.40M |\n| Dec 9 | +$177.11M | +$6.14M |\n| Dec 10 | -$41.05M | +$19.04M | [...] \nBitcoin Spot ETF Data\n\nAcross those four sessions, our calculation puts daily net inflow at roughly $768.07M for BTC ETF flows and -$18.78M for Ethereum ETF flows.\n\nTotal net assets for BTC products fell from $58.72B to $55.76B, far above the outflow, which points to valuation moves rather than redemptions.Ethereum Spot ETF Data",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Crypto ETF news today: Bitcoin Inflows Return as Altcoins Bleed Out | CoinStats",
+      "link": "https://coinstats.app/news/2fc7643ccce20bf34b359ba7b3fcf4b54f26d74dad8cd02e79e22ab9e839a740_Crypto-ETF-news-today-Bitcoin-Inflows-Return-as-Altcoins-Bleed-Out",
+      "description": "# Crypto ETF news today: Bitcoin Inflows Return as Altcoins Bleed Out\n- Bitcoin ETFs took in $110.34M today, snapping a two-day outflow streak led by BlackRock, while Ethereum, XRP, and Solana ETFs all recorded net outflows.\n- The broader crypto market cap sits at $2.77 trillion, up 0.7% in 24 hours, with Bitcoin dominance at 57.8%, as per Coingecko.\n- All eyes are now on the Fed meeting set for October 28, which could decide whether this mixed ETF picture turns fully green or fully red. [...] \n## Crypto ETF News Today: Bitcoin Leads Inflows as Altcoins Fall\n### Ethereum ETF Outflows: Back to the Red\nEthereum ETFs slipped back into outflow mode after just one day of inflows, losing $88.58M today. BlackRock led the exit with $104.71M in outflows, while Fidelity bucked the trend with $16.13M in inflows. Cumulative net inflow for Ethereum ETFs stands at $12.63B, total value traded was $506.23M, and net assets sit at $14.07B, or 4.99% of Ethereum’s market cap.\n\nEthereum ETF Outflow today\n\nSource: SoSoValue Chart",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Bitcoin ETFs Attract $1.2B as Crypto Prices Surge | ETF.com",
+      "link": "https://www.etf.com/sections/news/bitcoin-etfs-attract-12b-crypto-prices-surge",
+      "description": "# Bitcoin ETFs Attract $1.2B as Crypto Prices Surge\nEthereum funds see mixed results amid market rally.\n\nSpot bitcoin ETFs have generated $1.2 billion in net inflows over the past three trading days, as the price of the funds' underlying asset rose to its highest level since July. [...] \n## Ethereum Funds Face Challenges\nWhile Bitcoin-based products enjoyed substantial inflows, spot Ethereum funds' results were far more muted. Ethereum ETFs, which track the price of the blockchain protocol's ether token, generated net inflows of $4.2 million, despite $24 million in outflows from the Grayscale Ethereum Trust (ETHE), according to Farside data. [...] The iShares Ethereum Trust (ETHA) led Ethereum fund inflows with $14.3 million, while the Fidelity Ethereum Fund (FETH) attracted $12.5 million. \n\nYear-to-date, Ethereum ETFs have totaled net outflows of $541.8 million, with ETHE accounting for nearly $3 billion in outflows. ETHE is also a converted fund with a high fee, 2.5%.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Crypto Regulation News: The Bills, Rules and Decisions Shaping the Market",
+      "link": "https://verityadaily.com/crypto-regulation-news",
+      "description": "US crypto regulation now moves on four tracks: the CLARITY Act stalled in the Senate (49-50, Sep 15, 2026), the SEC is writing rules itself under Project Crypto, the GENIUS Act stablecoin law is enacted but only partly implemented, and the ETF pipeline keeps widening. Europe's MiCA is fully in force; India runs a FIU registration regime. This page tracks all of them, with the practical impact on holders. [...] \n| Track | What it decides | Status (Oct 11, 2026) | Key date |\n|---|---|---|---|\n| GENIUS Act | Stablecoin issuance, reserves, yield ban | Law since 2025; final rules partially outstanding | Enacted Jul 18, 2025; deadline missed Jul 18, 2026 |\n| ETF listing standards | Which crypto ETFs list on US exchanges | General standards live; 2026 wave approved | Sep 18, 2025 | [...] \nThe GENIUS Act — the first major US stablecoin law — was enacted on July 18, 2025. It created a federal framework for payment stablecoins: issuers must hold reserves, disclose them, and — the detail with the most consumer impact — issuers are banned from paying yield directly to token holders.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Medium",
+      "link": "https://medium.com/@jypalbishnoi90/crypto-regulation-news-the-bills-rules-and-decisions-shaping-the-market-eaa96f51d124",
+      "description": "# Crypto Regulation News: The Bills, Rules and Decisions Shaping the Market\n> Quick answer\n> \n> US crypto regulation now moves on four tracks: the CLARITY Act stalled in the Senate (49–50, Sep 15, 2026), the SEC is writing rules itself under Project Crypto, the GENIUS Act stablecoin law is enacted but only partly implemented, and the ETF pipeline keeps widening. Europe’s MiCA is fully in force; India runs a FIU registration regime. This page tracks all of them, with the practical impact on holders. [...] \n## The GENIUS Act: Stablecoin Rules One Year In\nThe GENIUS Act — the first major US stablecoin law — was enacted on July 18, 2025. It created a federal framework for payment stablecoins: issuers must hold reserves, disclose them, and — the detail with the most consumer impact — issuers are banned from paying yield directly to token holders. [...] What has happened since is the messy part. Federal agencies were expected to finalize implementing rules by July 18, 2026 — and they missed that deadline. The OCC has issued a proposed rule building the federal supervisory framework, FDIC and FinCEN work continues, and several final-rule pieces remain outstanding a year after enactment. Stablecoin issuance and banking integration proceed under a mix of the statute, interim guidance, and state regimes.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Crypto vs Bitcoin: Regulation, ETFs, and Tax Rules - LegalClarity",
+      "link": "https://legalclarity.org/crypto-vs-bitcoin-regulation-etfs-and-tax-rules",
+      "description": "# Crypto vs Bitcoin: Regulation, ETFs, and Tax Rules\nStablecoins Act (GENIUS Act) was signed into law on July 18, 2025, creating the first federal regulatory framework specifically for payment stablecoins.14The White House. Fact Sheet: President Signs GENIUS Act Into Law The law requires stablecoin issuers to maintain 100% reserve backing in U.S. dollars or short-term Treasuries, publish monthly reserve disclosures, and comply with the Bank Secrecy Act’s anti-money laundering requirements. [...] Issuers must also have the technical capability to freeze or seize stablecoins pursuant to lawful orders.14The White House. Fact Sheet: President Signs GENIUS Act Into Law The GENIUS Act carves stablecoins out as their own regulatory category, separate from both Bitcoin (a digital commodity) and digital securities.\n\nH.R. 3633, the Digital Asset Market Clarity Act of 2025, passed the House on July 17, 2025, and was pending in the Senate as of mid-2026.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Crypto Regulation — News & Analysis | Gokhshtein",
+      "link": "https://gokhshtein.com/topic/crypto-regulation",
+      "description": "# Crypto Regulation\nThe defining fight of this crypto era isn’t on a chart — it’s in committee rooms. Whether America writes real rules for digital assets decides where the industry’s capital, jobs, and builders live for a decade. This hub tracks every move: the CLARITY Act’s battle through Congress, stablecoin law, SEC and CFTC enforcement, and the senators and regulators deciding it — covered as politics, because that’s what it is.\n\nCoverage led by The Political Desk\n\nThe basics · reviewed September 25, 2026",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Blockchain Bites: SEC provides bright-line guidance on 'covered stablecoins', SEC greenlights options trading for spot Ether ETFs, Hyperliquid sets Jelly trades renewing code is law debate - Piper Alderman",
+      "link": "https://piperalderman.com.au/insight/blockchain-bites-sec-provides-bright-line-guidance-on-covered-stablecoins-sec-greenlights-options-trading-for-spot-ether-etfs-hyperliquid-sets-jelly-trades-renewing-code-is-law-debate",
+      "description": "# Insight\nSteven Pettigrove, Jake Huang, Luke Higgins and Luke Misthos of the Piper Alderman Blockchain Group bring you the latest legal, regulatory and project updates in Blockchain and Digital Law.\n\nRebalancing the scales? SEC provides bright-line guidance on ‘covered stablecoins’ [...] The statement declares that the offer and sale of ‘covered stablecoins’ will not be considered by the SEC to involve the offer and sale of securities under the US federal securities laws. This is dramatic shift from the past chair’s view of stablecoins, who described them as little more than poker chips. [...] Firm Dissent\n\nA dissenting opinion was published at the same time, with a lone SEC Commissioner attacking ‘proof of reserves’ published by stablecoin issuers and stating that the guidance ‘fails to unpack the consequences of this market structure and how it affects risk’. The dissent does not give legal analysis on the position put forward in the guidance, but criticises privately issued stablecoins generally.\n\nGlobal regulatory developments",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Macro Risks Affecting Crypto: Geopolitics, Dollar & Energy",
+      "link": "https://www.theblockradar.com/blog/macro-risks-affecting-crypto",
+      "description": "# Macro Risks Affecting Crypto: Geopolitics, Dollar & Energy\n## Why rates can make the dollar stronger\nHigher short-term rates can support the dollar because investors receive more yield for holding dollar assets. They also lift borrowing costs throughout the financial system, reducing the appeal of long-duration technology stocks, venture investments, and crypto tokens. [...] SMBC Group has taken a more conservative view, projecting one additional hike after December 2026. The disagreement is central to the 2027 crypto outlook, because the dollar’s path depends on expected rates, not only today’s policy setting. [\\[3\\]]()\n\nA Fed policy error has two possible forms. It can tighten into an economic slowdown and force asset sales, or ease too soon and allow inflation expectations, long-dated Treasury yields, and the dollar’s funding stress to reaccelerate. [...] Neither outcome automatically benefits crypto. A rapid easing cycle could improve liquidity, but it could also arrive after losses have already forced deleveraging. Inflation-driven easing may lift nominal asset prices while raising operating costs across the industry.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Dollar Strength and Geopolitical Tensions Weigh on Crypto Markets",
+      "link": "https://coinalertnews.com/news/2026/06/04/dollar-geopolitical-tensions-hurt-crypto",
+      "description": "The US dollar continues to hover near a two-month high, bolstered by safe-haven demand triggered by escalating tensions in the Gulf region. At the same time, the New Zealand dollar edged higher against major peers on Tuesday, supported by a hawkish Reserve Bank of New Zealand (RBNZ) stance. However, the overarching risk-off mood is casting a shadow over the cryptocurrency market, with Bitcoin and other digital assets under pressure. [...] Adding to the cautious tone, markets are keenly awaiting the US February nonfarm payrolls report due Friday. A robust jobs number could reinforce the Federal Reserve’s resolve to keep interest rates elevated, further strengthening the dollar and potentially exacerbating the sell-off in crypto. Conversely, a disappointing print might revive hopes of rate cuts, offering a reprieve for digital assets.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "ℂ𝕙𝕣𝕚𝕤 𝔻𝕦𝕣𝕒𝕟𝕕⚜🔱📊 on X: \"🌙 Evening Macro & Crypto Brief 🌍 Macro & Geopolitics • Markets remain focused on the Federal Reserve…\"",
+      "link": "https://x.com/badk1/status/2074210747123446227",
+      "description": "# ℂ𝕙𝕣𝕚𝕤 𝔻𝕦𝕣𝕒𝕟𝕕⚜🔱📊 on X: \"🌙 Evening Macro & Crypto Brief 🌍 Macro & Geopolitics • Markets remain focused on the Federal Reserve…\"\n\n🌙 Evening Macro & Crypto Brief\n\n🌍 Macro & Geopolitics\n\n• Markets remain focused on the Federal Reserve’s rate path and elevated U.S. Treasury yields.\n\n• Geopolitical risks remain on investors’ radar, but no major developments have significantly shifted market sentiment today. [...] • U.S. equities continue to show resilience, led by technology stocks and persistent AI optimism.\n\n⸻\n\n🏦 Rates • Dollar • Commodities\n\n🇺🇸 U.S. Treasury Yields\n\nTreasury yields remain elevated, continuing to tighten financial conditions and limit upside for risk assets.\n\n💵 U.S. Dollar (DXY)\n\nThe Dollar remains firm. A sustained breakout higher could create additional headwinds for Bitcoin and broader risk assets.\n\n🛢️ WTI Crude Oil\n\nWTI continues to consolidate following its recent pullback. [...] • U.S. Treasury yields.\n• U.S. Dollar (DXY).\n• Federal Reserve communication.\n• Spot Bitcoin ETF flows.\n\nAs long as these factors remain supportive, Bitcoin and Ethereum could continue gravitating toward higher liquidity zones.\n\n⸻\n\nSeparating Facts From Market Noise\n\nFollow @badk1 and RT please 🙏👈\n\nDaily Macro • Crypto • Markets insights.\n\n[Image 1]",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Soft dollar lifts crypto as Strait of Hormuz tensions simmer",
+      "link": "https://cryptobriefing.com/soft-dollar-lifts-crypto-hormuz-tensions",
+      "description": "# Soft dollar lifts crypto as Strait of Hormuz tensions simmer\n## Why the dollar dropped and crypto caught a bid\nThe trigger this time was disappointing US economic data that pushed the dollar index to levels not seen in over a month. For a market that spent much of the spring watching the Fed for rate signals, softer data reads as a higher probability that monetary policy loosens sooner rather than later. Cheaper money, in theory, flows toward riskier corners of the market. [...] \n## Competing forces and what to watch\nThe macro setup heading into the coming weeks is genuinely unusual. Dollar weakness and potential rate-cut expectations should, by the textbook, support risk assets including crypto. But the geopolitical overlay is the kind of variable that doesn’t fit neatly into models. [...] If Strait of Hormuz tensions escalate into actual supply disruptions, oil prices spike. That feeds directly into inflation expectations, which complicates the Fed’s path and could strengthen the dollar again. The very catalyst giving crypto a lift today could reverse if the situation in the Gulf deteriorates.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Crypto holds steady amid inflation outlook and geopolitics risks, Nexo says",
+      "link": "https://finance.yahoo.com/news/crypto-holds-steady-amid-inflation-210029867.html",
+      "description": "# Crypto holds steady amid inflation outlook and geopolitics risks, Nexo says\nGeopolitical tensions have also influenced market dynamics. Rising uncertainty surrounding U.S.–Iran relations has boosted safe-haven flows into the dollar and gold while limiting upside in liquidity-sensitive assets such as crypto.\n\nKalchev noted that U.S. Bitcoin ETFs recorded about $165 million in net outflows, while Ethereum ETFs saw roughly $130 million leave the market, mirroring broader reports of institutional caution as investors reassess exposure amid macro volatility. [...] Beyond crypto, markets have shown mixed risk appetite, with gold trading near record levels and the dollar on track for a strong weekly gain as investors hedge geopolitical risks and rate uncertainty.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "Crypto markets are finally showing signs of life!\n\nHere's what happened today:\n\n$BTC reclaimed $61K, jumping 4.5% in the last 24 hours.\n\n$ETH surged 5% to around $1,644.\n\nThe total crypto market cap climbed above $2.12 trillion.\n\n$SOL stole the spotlight with a 10% daily gain,",
+      "link": "https://x.com/CryptoTimes_io/status/2072654846889803834",
+      "description": "# Post\nOther major winners: •$XRP: +4.3% •$BNB: +3% •$DOGE: +4.2% Despite today's rally, the Fear & Greed Index is still at 21 (Extreme Fear), showing that sentiment remains cautious even as prices recover. Bitcoin continues to dominate the market with a 58% market share, while Ethereum holds around 9.4%. Analysts say the rebound was supported by: $BTC holding key support levels near its 200-week moving average. Improving macro sentiment and easing inflation expectations.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "KryptoEkipa on X: \"Dzień dobry w poniedziałek ☕️ Nowy tydzień rozpoczynamy od kolejnych spadków na rynku kryptowalut. Bitcoin znajduje się w okolicach 74 tys. USD, a Ethereum spada w pobliże 2,1 tys. USD. Fear & Greed wynosi 26 pkt. i wskazuje na strach wśród inwestorów. Kapitalizacja rynku spadł… / X",
+      "link": "https://x.com/KryptoEkipa/status/2119713601644638416",
+      "description": "# Post\n💰 Bitcoin (BTC): ~$74 033 (-2,30%) Ethereum (ETH): ~$2 102 (-5,95%) BNB: ~$679 (-2,78%) Dzisiejsze wiadomości 👇 1️⃣ Bitcoin spada poniżej 74 tys. USD, a likwidacje przekraczają 1 mld USD! Bitcoin ponownie znalazł się pod silną presją i zszedł poniżej poziomu 74 tys. USD. W ciągu tygodnia amerykańskie spot ETF-y na BTC zanotowały około 1,28 mld USD odpływów. Jednocześnie fala likwidacji pozycji z dźwignią przekroczyła 1 mld USD. [...] Oznacza to zwiększenie liczby tokenów dostępnych poza wcześniejszym harmonogramem blokady. Duże unlocki są zwykle uważnie obserwowane przez traderów ze względu na możliwy wpływ dodatkowej podaży na rynek. W tym samym zestawieniu wydarzeń pojawiła się również informacja o utworzeniu unijnej grupy zadaniowej ds. sankcji. 8️⃣ Binance przywraca wypłaty HYPE i APT po ataku, ale rezerwy BTC mocno spadły! Binance ponownie uruchomiło wypłaty Hyperliquid i Aptos po ataku z 29 października. [...] \n# Conversation\nKapitalizacja rynku spadła o 3,13% do 2,46 bln USD, a likwidacje w ciągu ostatnich 24 godzin przekroczyły 1,16 mld USD. 💰 Bitcoin (BTC): ~$74 033 (-2,30%) Ethereum (ETH): ~$2 102 (-5,95%) BNB: ~$679 (-2,78%) Dzisiejsze wiadomości 👇 1️⃣ Bitcoin spada poniżej 74 tys. USD, a likwidacje przekraczają 1 mld USD! Bitcoin ponownie znalazł się pod silną presją i zszedł poniżej poziomu 74 tys. USD. W ciągu tygodnia amerykańskie spot ETF-y na BTC zanotowały około 1,28 mld USD odpływów.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "𝗧𝗵𝗲 𝗨𝘁𝗶𝗹𝗶𝘁𝘆 𝗛𝘂𝗯 🌊 on X: \"🚨 WEB3 DAILY UPDATE — OCTOBER 14, 2026 Good morning, Web3 family! 🫡 The market is trying to recover, but volatility is still around. Here are today's key things to watch. 👇 ₿ 1. BITCOIN: BUYERS ARE TESTING THE MARKET Bitcoin rebounded from around $81K… / X",
+      "link": "https://x.com/Officialtuh/status/2110236284413264187",
+      "description": "# Post\n♦️ 2. ETHEREUM & ALTCOINS Ethereum is trading around $2.5K. Some Ethereum Layer 2 tokens, including Optimism (OP), zkSync (ZK) and Arbitrum (ARB), have recorded notable gains. Remember, short-term rallies don't automatically mean a sustained recovery. 📉 3. MARKET SENTIMENT REMAINS MIXED Recent selling has affected altcoins more heavily than Bitcoin. Liquidations and uncertainty are keeping traders cautious, so don't mistake every bounce for the start of a new bull run. 🤖 4. [...] 🚨 WEB3 DAILY UPDATE — OCTOBER 14, 2026 Good morning, Web3 family! 🫡 The market is trying to recover, but volatility is still around. Here are today's key things to watch. 👇 ₿ 1. BITCOIN: BUYERS ARE TESTING THE MARKET Bitcoin rebounded from around $81K toward $84K, but momentum has slowed near the $83.6K–$84K resistance zone. The next move will depend on whether buyers can sustain that momentum. ♦️ 2. ETHEREUM & ALTCOINS Ethereum is trading around $2.5K.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "KEBBI KING 👑 on X: \"THE CRYPTO MARKET IS MAKING A STRONG COMEBACK! Bitcoin is back above the $46,000 level, while Ethere…\"",
+      "link": "https://x.com/Kebbi_kingjr/status/2133585134490116150",
+      "description": "🔹 Bitcoin is recovering: Reclaiming $46,000 puts $BTC back above an important psychological price level and could strengthen bullish sentiment if buyers sustain the momentum.\n\n🔹 Ethereum is gaining momentum: $ETH approaching $1,500 suggests renewed buying interest and raises expectations of a broader market recovery.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    },
+    {
+      "title": "ZarGates on X: \"📊 ZARGATES Crypto Market Highlights | June 30, 2026 • Bitcoin fell below $59,500, currently trading around $59,100–$59,700, down approximately 1.3–1.8% today as selling pressure persisted. • Ethereum is trading near $1,580–$1,610, showing mixed moves but mostly down around https://t.co/zQnktU7OjY\" / X",
+      "link": "https://x.com/OAX_Foundation/status/2071924946918580728",
+      "description": "# Post\nLog inSign up\n\nuser avatar\n\nZarGates\n\n@ZARGATES\n\n📊 ZARGATES Crypto Market Highlights | June 30, 2026 • Bitcoin fell below $59,500, currently trading around $59,100–$59,700, down approximately 1.3–1.8% today as selling pressure persisted. • Ethereum is trading near $1,580–$1,610, showing mixed moves but mostly down around 1–1.5% amid broader market weakness. [...] • Total crypto market cap remains under pressure near $2.2 trillion, with Bitcoin dominance staying elevated as altcoins showed mixed performance. • Market sentiment stays cautious, with Bitcoin struggling to hold key support levels and triggering further downside moves. • Trading volume has been decent, reflecting ongoing participation as traders react to the breakdown below $60K. [...] • Selective altcoin strength is visible in gainers, but the broader market remains dominated by risk-off flows and profit-taking. • Long-term holders continue accumulating on dips, while short-term sentiment remains weak with Fear & Greed staying in extreme fear territory. • Many altcoins are seeing sharper moves than Bitcoin, highlighting the current lack of broad-based conviction in the market.",
+      "pubDate": "",
+      "source": "Tavily web search"
+    }
+  ]
+}
